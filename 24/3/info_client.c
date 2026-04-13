@@ -24,7 +24,7 @@ int main(int argc, char *argv[]) {
         return 1;
     }
 
-    char buf[2048];
+    char buf[2048];`
     int pos = 0;
 
     getcwd(buf, 256);
