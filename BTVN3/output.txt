@@ -1,0 +1,14 @@
+----- Command: whoami -----
+codespace
+
+----- Command: dir -----
+http_server    output.txt     telnet_server.c  test_client.py  time_server.c
+http_server.c  telnet_server  temp_18754.txt   time_server     users.txt
+
+----- Command: pwd -----
+/workspaces/IT4060---Laptrinhmang/BTVN3
+
+----- Command: dir -----
+http_server    output.txt     telnet_server.c  test_client.py  time_server.c
+http_server.c  telnet_server  temp_19509.txt   time_server     users.txt
+

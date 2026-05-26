@@ -1,0 +1,8 @@
+
+--- Lenh 'dir' do user 'admin' chay ---
+b3_1	b3_2.c	 btvn2	  btvn3.c  temp_out_124131274827456.txt
+b3_1.c	btvn1	 btvn2.c  btvn4    users.txt
+b3_2	btvn1.c  btvn3	  btvn4.c
+
+--- Lenh 'pwd' do user 'admin' chay ---
+/workspaces/IT4060---Laptrinhmang/19.5
